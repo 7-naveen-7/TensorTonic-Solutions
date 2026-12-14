@@ -5,11 +5,9 @@ def gradient_descent_quadratic(a: float, b: float, c: float, x0: float, lr: floa
     Returns the final scalar x after the requested iterations.
     """
     x = float(x0)
-    trajectory = x
     
     for _ in range(steps):
         grad = 2.0 * a * x + b
         x = x - lr * grad
-        trajectory = x
         
-    return trajectory
+    return x
